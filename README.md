@@ -1,4 +1,4 @@
-Актуализировано: 2026-12-13 18:30
+Актуализировано: 2026-12-13 19:20
 
 # gameartstudioteam.pp.ua - сайт студии GameArtStudioTeam
 
@@ -12,12 +12,13 @@
 | `src/games.json` | Список игр (slug, название, пакет, иконка, описание, доп. страницы) | правится руками |
 | `src/games/<slug>/privacy.md` | Политика игры (Markdown, English) | из шаблона `src/templates/privacy.md` |
 | `src/games/<slug>/delete.md` | Как удалить данные этой игры | из шаблона `src/templates/delete.md` |
+| `src/games/<slug>/terms.md` | Необязательно: условия использования (Terms of Use, отказ от ответственности, виртуальные предметы, покупки) -> `/terms/<slug>/` | из шаблона `src/templates/terms.md` |
 | `src/games/<slug>/*.md` | Доп. страницы игры (например условия наград) | поле `extra_pages` в games.json |
 | `src/site/home.html` | Текст главной; `{{GAMES}}` заменяется карточками игр | правится руками |
 | `src/build.py` | Сборка всего сайта в корень репо | `python src/build.py` (нужен `pip install markdown`) |
 | `img/<slug>.png` | Иконка игры 192x192 | иконка из листинга Play |
 | `app-ads.txt` | Строки AdMob/медиации всех игр аккаунта Play | правится руками (см. ниже) |
-| `index.html`, `privacy/`, `delete-data/`, `reward-terms/`, `404.html`, `style.css`, `sitemap.xml` | СГЕНЕРИРОВАНЫ build.py, руками не править | |
+| `index.html`, `privacy/`, `delete-data/`, `terms/`, `reward-terms/`, `404.html`, `style.css`, `sitemap.xml` | СГЕНЕРИРОВАНЫ build.py, руками не править | |
 
 Адреса:
 - главная `https://gameartstudioteam.pp.ua/`
@@ -31,6 +32,7 @@
 1. Собрать факты об игре: пакет, какие SDK реально в сборке (реклама и медиация, Firebase Analytics/Crashlytics, Tenjin, IAP, Play Games, уведомления), есть ли в игре кнопка удаления данных и окно согласия (UMP), целевой возраст, текущая форма Data safety в Play Console.
 2. `src/games/<slug>/privacy.md` - скопировать `src/templates/privacy.md`, заполнить все `{{...}}`, убрать лишние SDK, удалить блок `TEMPLATE RULES`. Текст обязан совпадать с Data safety.
 3. `src/games/<slug>/delete.md` - из `src/templates/delete.md` так же.
+3a. Необязательно: `src/games/<slug>/terms.md` из `src/templates/terms.md` (условия использования с отказом от ответственности; Google их не требует, но они защищают при покупках и рекламе). Есть файл - появится `/terms/<slug>/` и кнопка Terms of Use в карточке игры.
 4. `img/<slug>.png` - иконка игры 192x192 (из листинга Play).
 5. В `src/games.json` добавить объект игры (порядок в файле = порядок на главной).
 6. `python src/build.py` - скрипт падает, если нет файлов, остались `{{...}}` или повторяется slug. Открыть `index.html`, `privacy/<slug>/index.html` локально и проверить глазами.

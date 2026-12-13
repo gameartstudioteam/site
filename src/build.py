@@ -1,6 +1,7 @@
 # Builds the static site of GameArtStudioTeam from src/ into the repo root (served by GitHub Pages).
 # Usage: python src/build.py   (needs: pip install markdown)
-# Games come from src/games.json; each game has src/games/<slug>/privacy.md and delete.md (+ optional extra pages).
+# Games come from src/games.json; each game has src/games/<slug>/privacy.md and delete.md
+# (+ optional terms.md -> /terms/<slug>/, + optional extra pages).
 import markdown, os, re, html, json, sys
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -35,7 +36,7 @@ def page(title, body, desc=''):
 <main>
 {body}
 </main>
-<footer>&copy; 2026 {STUDIO} &middot; <a href="mailto:{MAIL}">{MAIL}</a> &middot; <a href="/privacy/">Privacy policies</a> &middot; <a href="/delete-data/">Delete data</a></footer>
+<footer>&copy; 2026 {STUDIO} &middot; <a href="mailto:{MAIL}">{MAIL}</a> &middot; <a href="/privacy/">Privacy policies</a> &middot; <a href="/delete-data/">Delete data</a> &middot; <a href="/terms/">Terms of use</a></footer>
 </body></html>
 """
 
@@ -69,7 +70,8 @@ for g in games:
     for k in ('slug', 'name', 'package', 'short'):
         if not g.get(k):
             errors.append(f"{g.get('slug', '?')}: missing '{k}'")
-    for f in ['privacy.md', 'delete.md'] + [x.get('md', '') for x in g.get('extra_pages', [])]:
+    opt = ['terms.md'] if os.path.exists(os.path.join(src, 'games', g.get('slug', ''), 'terms.md')) else []
+    for f in ['privacy.md', 'delete.md'] + opt + [x.get('md', '') for x in g.get('extra_pages', [])]:
         p = os.path.join(src, 'games', g.get('slug', ''), f)
         if not os.path.exists(p):
             errors.append(f"{g.get('slug')}: missing src/games/{g.get('slug')}/{f}")
@@ -84,7 +86,7 @@ if errors:
 
 write('style.css', CSS + '\n')
 
-cards, priv_items, del_items = [], [], []
+cards, priv_items, del_items, terms_items = [], [], [], []
 for g in games:
     s, name = g['slug'], g['name']
     play = g.get('store_url') or f"https://play.google.com/store/apps/details?id={g['package']}"
@@ -94,6 +96,12 @@ for g in games:
     write(f'delete-data/{s}/index.html', page(g.get('delete_title', f'Delete your data - {name}'),
           md(f'games/{s}/delete.md'), f'How to delete your {name} data.'))
     extra_btns = ''
+    has_terms = os.path.exists(os.path.join(src, 'games', s, 'terms.md'))
+    if has_terms:
+        write(f'terms/{s}/index.html', page(g.get('terms_title', f'Terms of Use - {name}'),
+              md(f'games/{s}/terms.md'), f'Terms of use of the Android game {name} by {STUDIO}.'))
+        extra_btns += f'\n<a class="btn alt" href="/terms/{esc(s)}/">Terms of Use</a>'
+        terms_items.append(f'<li><a href="/terms/{esc(s)}/">{esc(name)}</a></li>')
     for x in g.get('extra_pages', []):
         write(f"{x['path'].strip('/')}/index.html", page(x['title'], md(f"games/{s}/{x['md']}"), x.get('desc', x['title'])))
         extra_btns += f'\n<a class="btn alt" href="/{esc(x["path"].strip("/"))}/">{esc(x["label"])}</a>'
@@ -129,9 +137,17 @@ write('delete-data/index.html', page(f'Delete your data - {STUDIO}', f"""<h1>Del
 <p>You can also reset or delete your Android advertising ID in Android Settings &gt; Google &gt; Ads. Uninstalling a game deletes its local save.</p>""",
       f'How to delete your data in the games by {STUDIO}.'))
 
+write('terms/index.html', page(f'Terms of use - {STUDIO}', f"""<h1>Terms of use</h1>
+<p>Terms of use of the games by {STUDIO}:</p>
+<div class="card"><ul class="list">
+{chr(10).join(terms_items) or '<li>No game has separate terms yet.</li>'}
+</ul></div>
+<p>Questions: <a href="mailto:{MAIL}">{MAIL}</a>.</p>""", f'Terms of use of the games by {STUDIO}.'))
+
 write('404.html', page(f'Page not found - {STUDIO}', '<h1>Page not found</h1><p><a href="/">Go to the home page</a></p>'))
 
-urls = ['/', '/privacy/', '/delete-data/'] + [f'/privacy/{g["slug"]}/' for g in games] + [f'/delete-data/{g["slug"]}/' for g in games] \
+urls = ['/', '/privacy/', '/delete-data/', '/terms/'] + [f'/privacy/{g["slug"]}/' for g in games] + [f'/delete-data/{g["slug"]}/' for g in games] \
+    + [f'/terms/{g["slug"]}/' for g in games if os.path.exists(os.path.join(src, 'games', g['slug'], 'terms.md'))] \
     + [f'/{x["path"].strip("/")}/' for g in games for x in g.get('extra_pages', [])]
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
