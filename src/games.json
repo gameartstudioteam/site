@@ -15,5 +15,14 @@
         "title": "Pre-registration reward terms - Vibe Racer"
       }
     ]
+  },
+  {
+    "slug": "gardencartride",
+    "name": "Bugaga Garden Cart Ride",
+    "package": "com.GameArtForKids.BugagaGardenCartRide",
+    "icon": "/img/gardencartride.png",
+    "short": "A chicken stole a golden egg and flees the Gardener: launch a tin toy cart from a slingshot through the garden, collect coins and upgrade the cart, the slingshot and your heroes.",
+    "privacy_title": "Privacy Policy for Bugaga Garden Cart Ride",
+    "delete_title": "Delete your data - Bugaga Garden Cart Ride"
   }
 ]
