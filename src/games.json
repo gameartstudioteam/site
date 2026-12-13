@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "viberacer",
+    "name": "Vibe Racer",
+    "package": "com.GameArtForKids.VibeRacer",
+    "icon": "/img/viberacer.png",
+    "short": "Arcade traffic racer: weave through city traffic at full speed, overtake without touching other cars, collect coins, unlock and upgrade cars.",
+    "privacy_title": "Privacy Policy for Vibe Racer",
+    "delete_title": "Delete your data - Vibe Racer",
+    "extra_pages": [
+      {
+        "path": "reward-terms",
+        "md": "reward-terms.md",
+        "label": "Pre-registration reward terms",
+        "title": "Pre-registration reward terms - Vibe Racer"
+      }
+    ]
+  }
+]
