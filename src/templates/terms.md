@@ -3,7 +3,7 @@
 - Keep only what is true for the game: no IAP -> delete section 3 except the first two bullets (or all of it if there are no virtual items);
   no ads -> delete section 4; no leaderboards -> delete the last sentence of section 5; button names (RESTORE PURCHASES, DELETE MY DATA) must match the game.
 - Children / Families games: rewrite section 2 (parental consent), section 3 (purchases only by a parent) and section 4 (only family-safe ad networks); ask the user before publishing.
-- Section 11 (law of Ukraine) is the studio decision of 2026-12-13; do not change it per game without the user.
+- Section 11 has no choice of law on purpose (user decision 2026-12-13): do not add one without the user.
 -->
 # Terms of Use for {{GAME_NAME}}
 
@@ -58,9 +58,9 @@ As far as the law allows, we are not liable for indirect or consequential damage
 
 You can stop using the Game at any time by uninstalling it. We may end your licence if you break these terms. Sections 3 (no monetary value of Virtual Items), 8, 9 and 11 continue to apply after that.
 
-## 11. Law and disputes
+## 11. Disputes
 
-These terms are governed by the laws of Ukraine. If you are a consumer, you also keep the protection of the mandatory laws of the country where you live, and you may bring a claim in the courts of that country. Before going to court, please write to us: most problems can be solved by e-mail.
+If you have a problem or a complaint, please write to us first at support@gameartstudioteam.pp.ua: most problems can be solved by e-mail. Nothing in these terms limits the rights you have as a consumer under the laws of the country where you live.
 
 ## 12. Changes to these terms
 

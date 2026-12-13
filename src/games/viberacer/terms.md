@@ -51,9 +51,9 @@ As far as the law allows, we are not liable for indirect or consequential damage
 
 You can stop using the Game at any time by uninstalling it. We may end your licence if you break these terms. Sections 3 (no monetary value of Virtual Items), 8, 9 and 11 continue to apply after that.
 
-## 11. Law and disputes
+## 11. Disputes
 
-These terms are governed by the laws of Ukraine. If you are a consumer, you also keep the protection of the mandatory laws of the country where you live, and you may bring a claim in the courts of that country. Before going to court, please write to us: most problems can be solved by e-mail.
+If you have a problem or a complaint, please write to us first at support@gameartstudioteam.pp.ua: most problems can be solved by e-mail. Nothing in these terms limits the rights you have as a consumer under the laws of the country where you live.
 
 ## 12. Changes to these terms
 
