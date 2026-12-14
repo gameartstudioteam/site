@@ -24,5 +24,68 @@
     "short": "A chicken stole a golden egg and flees the Gardener: launch a tin toy cart from a slingshot through the garden, collect coins and upgrade the cart, the slingshot and your heroes.",
     "privacy_title": "Privacy Policy for Bugaga Garden Cart Ride",
     "delete_title": "Delete your data - Bugaga Garden Cart Ride"
+  },
+  {
+    "slug": "arrowice",
+    "name": "Arrow Ice: 3D Puzzle",
+    "package": "com.gameartforkids.ArrowIce3DPuzzle",
+    "icon": "/img/arrowice.png",
+    "short": "A calm 3D brain puzzle in a glowing arctic night: tap the arrows to send them off a crystal cube, clear the cube and solve 250 levels.",
+    "privacy_title": "Privacy Policy for Arrow Ice: 3D Puzzle",
+    "delete_title": "Delete your data - Arrow Ice: 3D Puzzle"
+  },
+  {
+    "slug": "pinkpony",
+    "name": "Pink Pony Sweet Runner",
+    "package": "com.GameArtForKids.LadybirdPonyBronyRunner",
+    "icon": "/img/pinkpony.png",
+    "short": "A sweet endless runner for kids: run as a pink pony, jump over obstacles, collect candies, complete daily tasks and unlock new ponies.",
+    "privacy_title": "Privacy Policy for Pink Pony Sweet Runner",
+    "delete_title": "Delete your data - Pink Pony Sweet Runner"
+  },
+  {
+    "slug": "popit",
+    "name": "Pop It Relax",
+    "package": "com.GameArtForKids.PopIt",
+    "icon": "/img/popit.png",
+    "short": "A calm pop it game: tap soft rainbow bubbles on many shapes, earn coins and unlock new shapes and backgrounds. No timers, play at your own pace.",
+    "privacy_title": "Privacy Policy for Pop It Relax",
+    "delete_title": "Delete your data - Pop It Relax"
+  },
+  {
+    "slug": "sweetdolls",
+    "name": "Ladybird Dolls Dressing For Girls",
+    "package": "com.GameArtForKids.SweetDollsDressingGameForGirls",
+    "icon": "/img/sweetdolls.png",
+    "short": "A dress-up game for kids: pick hair, dresses and shoes for cute dolls, show off each look, collect stars to unlock new dolls and open surprise gifts.",
+    "privacy_title": "Privacy Policy for Ladybird Dolls Dressing For Girls",
+    "delete_title": "Delete your data - Ladybird Dolls Dressing For Girls"
+  },
+  {
+    "slug": "ladybirddressing",
+    "name": "Ladybird Dolls Dressing",
+    "package": "com.GameArtForKids.LadybirdDollsDressing",
+    "icon": "/img/ladybirddressing.png",
+    "short": "A doll dress-up game for kids: dress two ladybird dolls in dresses, hairstyles and accessories, colour the clothes, collect coins and open new outfits.",
+    "privacy_title": "Privacy Policy for Ladybird Dolls Dressing",
+    "delete_title": "Delete your data - Ladybird Dolls Dressing"
+  },
+  {
+    "slug": "ladybirdspring",
+    "name": "Ladybird Dolls Spring Dressing",
+    "package": "com.GameArtForKids.LadybirdDollsSpringDressing",
+    "icon": "/img/ladybirdspring.png",
+    "short": "A children's doll dress-up game: pick spring outfits for a ladybug-themed doll, finish with a photo shoot, earn coins from cute helpers, unlock a second doll and open the daily gift chest.",
+    "privacy_title": "Privacy Policy for Ladybird Dolls Spring Dressing",
+    "delete_title": "Delete your data - Ladybird Dolls Spring Dressing"
+  },
+  {
+    "slug": "ladybugstyle",
+    "name": "Ladybird Dolls Dressing Ladybug Style",
+    "package": "com.GameArtForKids.LadybirdDollsLadybugStyle",
+    "icon": "/img/ladybugstyle.png",
+    "short": "A doll dress-up game for kids in ladybug style: choose dresses, hairstyles and accessories, colour the outfits, earn coins and open new items.",
+    "privacy_title": "Privacy Policy for Ladybird Dolls Dressing Ladybug Style",
+    "delete_title": "Delete your data - Ladybird Dolls Dressing Ladybug Style"
   }
 ]
