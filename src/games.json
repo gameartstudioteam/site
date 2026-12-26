@@ -96,5 +96,14 @@
     "short": "A glowing squishy toy game: squish soft jelly toys, burst the juice, open capsules and collect all 20 squishies.",
     "privacy_title": "Privacy Policy for Squishy Glow",
     "delete_title": "Delete your data - Squishy Glow"
+  },
+  {
+    "slug": "keycapworkshop",
+    "name": "Keycap Workshop: ASMR Clicker",
+    "package": "com.gameartstudioteam.keycapworkshop",
+    "icon": "/img/keycapworkshop.png",
+    "short": "A cozy keyboard workshop: type on a 3D keyboard with satisfying sounds, collect keycaps, build custom keyboards and complete orders for clients.",
+    "privacy_title": "Privacy Policy for Keycap Workshop: ASMR Clicker",
+    "delete_title": "Delete your data - Keycap Workshop: ASMR Clicker"
   }
 ]
