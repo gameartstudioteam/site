@@ -87,5 +87,14 @@
     "short": "A doll dress-up game for kids in ladybug style: choose dresses, hairstyles and accessories, colour the outfits, earn coins and open new items.",
     "privacy_title": "Privacy Policy for Ladybird Dolls Dressing Ladybug Style",
     "delete_title": "Delete your data - Ladybird Dolls Dressing Ladybug Style"
+  },
+  {
+    "slug": "squishyglow",
+    "name": "Squishy Glow: ASMR Fidget Toys",
+    "package": "com.gameartstudioteam.squishyglow",
+    "icon": "/img/squishyglow.png",
+    "short": "A glowing squishy toy game: squish soft jelly toys, burst the juice, open capsules and collect all 20 squishies.",
+    "privacy_title": "Privacy Policy for Squishy Glow",
+    "delete_title": "Delete your data - Squishy Glow"
   }
 ]
