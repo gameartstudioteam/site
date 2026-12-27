@@ -1,6 +1,6 @@
 # Privacy Policy for Keycap Workshop: ASMR Clicker
 
-Effective date: December 26, 2026
+Effective date: December 27, 2026
 Developer: GameArtStudioTeam ("we", "us")
 Contact: support@gameartstudioteam.pp.ua
 Website: https://gameartstudioteam.pp.ua
@@ -14,29 +14,35 @@ Your progress (coins, gems, keycaps, keyboards, orders, levels, settings, timers
 
 ## 2. Information collected through third-party services
 
-**Advertising (Google AdMob).** The game shows ads (rewarded video and interstitial ads) served by Google AdMob only; no other ad network is used. To serve and measure ads, Google may collect your Android advertising ID, IP address, approximate location, device information, ad interactions and diagnostic data. Where the law requires it (EEA, UK, Switzerland, some US states) the game shows a consent form (Google User Messaging Platform) before ads are requested, and where that law gives you this right you can change your choice later in the game's Settings (Privacy). Google processes this data under its own privacy policy. Watching a rewarded video is always optional.
+**Advertising (Google AdMob).** The game shows ads (rewarded video and interstitial ads) served by Google AdMob only; no other ad network is used. To serve and measure ads, Google may collect your Android advertising ID, IP address, approximate location, device information, ad interactions and diagnostic data. Where the law requires it (EEA, UK, Switzerland, some US states) the game shows a consent form (Google User Messaging Platform) before ads are requested, and where that law gives you this right you can change your choice later in the game's Settings (Ad consent). Google processes this data under its own privacy policy. Watching a rewarded video is always optional.
 
-**Attribution and marketing measurement (Tenjin).** We use Tenjin to learn which advertising campaigns bring players to the game and how well they perform. Tenjin receives your Android advertising ID (and the "limit ad tracking" setting), an app-specific device identifier, your IP address (used to determine the country), device and app information (model, operating system version, language, carrier, connection type, app version), the Google Play install referrer, app opens and sessions, and the revenue from ads shown in the game. Tenjin processes this data on our behalf as our service provider. Tenjin starts only after the consent question is settled; if you do not give consent, nothing is sent to Tenjin, and if you withdraw consent later in the game's Settings (Privacy), Tenjin is switched off (opt-out). Tenjin's privacy policy: https://tenjin.com/privacy/
+**Attribution and marketing measurement (Tenjin).** We use Tenjin to learn which advertising campaigns bring players to the game and how well they perform. Tenjin receives your Android advertising ID (and the "limit ad tracking" setting), an app-specific device identifier, your IP address (used to determine the country), device and app information (model, operating system version, language, carrier, connection type, app version), the Google Play install referrer, app opens and sessions, the revenue from ads shown in the game, and in-app purchases (product, price, currency, order number and the purchase receipt from Google Play). Tenjin processes this data on our behalf as our service provider. Tenjin starts only after the consent question is settled; if you do not give consent, nothing is sent to Tenjin, and if you withdraw consent later in the game's Settings (Ad consent), Tenjin is switched off (opt-out). Tenjin's privacy policy: https://tenjin.com/privacy/
+
+**Game analytics, crash reports and settings (Google Firebase).** We use Google Analytics for Firebase, Firebase Crashlytics and Firebase Remote Config, all provided by Google. Analytics tells us how the game is played: screens opened, tutorial steps, orders and levels finished, ads watched, purchases, session length, the advertising campaign the install came from, a random installation identifier created by the game, a Firebase app instance identifier, the advertising ID where you allow it, device model, operating system version, language and approximate location (country or region, derived from the IP address). Crashlytics receives error and crash reports: the technical trace, the device model and state, the game version, the last actions in the game and a random installation identifier. Remote Config lets us change game settings, such as how often ads appear; it uses a Firebase installation identifier, the game version, language and country. Analytics and crash reports are off until the consent question is settled; if you do not give consent they stay off, and you can change your choice later in the game's Settings (Ad consent) where it is offered. The game asks Google for the current Remote Config settings when it starts. Firebase privacy information: https://firebase.google.com/support/privacy
+
+**In-app purchases (Google Play Billing).** Purchases are optional. Google Play processes the payment under its own privacy policy; we never see your card or bank details. The game receives from Google Play the product, the price and currency, the order number and a purchase token, uses them to hand over what you bought, and keeps the numbers of completed orders in the save on your device.
 
 **Engine statistics (Unity).** The game is built with the Unity engine. When the game starts, the engine may send Unity anonymous device statistics: device model, operating system version, processor and graphics chip type, memory size, screen resolution, language, the app identifier and version, a device identifier generated by the engine and your IP address. Unity uses them for its own statistics about the devices its engine runs on; we do not receive this data. Unity's privacy policy: https://unity.com/legal/privacy-policy
 
+**Notifications.** If you allow it, the game shows reminders (for example, that a keycap is printed or a daily gift is waiting). They are scheduled on your device by the game itself; no push service is used and nothing is sent to us. You can turn them off in the game's Settings or in Android Settings.
+
 ## 3. How we use the information
 
-To run the game, show and measure ads, measure our advertising campaigns, improve the game, and prevent fraud and abuse.
+To run the game, deliver purchases, show and measure ads, measure our advertising campaigns, understand how the game is played, find and fix errors, improve the game, and prevent fraud and abuse.
 
 ## 4. Sharing
 
-We do not sell personal information. Data goes to our service providers Google (AdMob, Google Play), Tenjin (attribution and marketing measurement) and Unity (engine statistics), as described in section 2. We share it with no one else unless the law requires it.
+We do not sell personal information. Data goes to our service providers Google (AdMob, Firebase, Google Play and its billing), Tenjin (attribution and marketing measurement) and Unity (engine statistics), as described in section 2. We share it with no one else unless the law requires it.
 
 ## 5. Your choices
 
 - Advertising ID: reset or delete it, or opt out of ad personalisation, in Android Settings > Google > Ads.
-- Consent: use the Privacy option in the game's Settings where it is offered. It also controls Tenjin.
+- Consent: use the Ad consent option in the game's Settings where it is offered. It also controls Tenjin, analytics and crash reports.
 - Deletion: uninstall the game to delete the local save and the album. To ask us to delete data we may hold, write to support@gameartstudioteam.pp.ua (see https://gameartstudioteam.pp.ua/delete-data/keycapworkshop/). Data held by Google, Unity and Tenjin is managed through their own tools; we can ask them to delete data linked to your device on request.
 
 ## 6. Your rights
 
-Depending on where you live (for example in the EEA, the UK, Switzerland or California), you may have the right to access, correct or delete personal data about you, to object to or restrict its processing, to withdraw consent at any time (in the game's Settings, Privacy, where it is offered), and to complain to your local data protection authority. Because we do not identify players, we usually cannot link data to you without details from you, such as the approximate date you played and your device model. To use these rights, write to support@gameartstudioteam.pp.ua; we reply within 30 days. We do not sell or share personal information for cross-context behavioural advertising in the sense of the California law, other than ads served by Google AdMob as described above.
+Depending on where you live (for example in the EEA, the UK, Switzerland or California), you may have the right to access, correct or delete personal data about you, to object to or restrict its processing, to withdraw consent at any time (in the game's Settings, Ad consent, where it is offered), and to complain to your local data protection authority. Because we do not identify players, we usually cannot link data to you without details from you, such as the approximate date you played and your device model. To use these rights, write to support@gameartstudioteam.pp.ua; we reply within 30 days. We do not sell or share personal information for cross-context behavioural advertising in the sense of the California law, other than ads served by Google AdMob as described above.
 
 ## 7. Children
 
@@ -44,7 +50,7 @@ The game is intended for a general audience aged 13 and over and is not directed
 
 ## 8. Security and retention
 
-The Google, Unity and Tenjin SDKs send data over encrypted connections (HTTPS). Advertising data is retained by Google under its policy. Tenjin keeps attribution data for as long as our Tenjin account is active, under its privacy policy, and deletes it when the account is closed (copies may remain in its backups for a limited time).
+The Google, Unity and Tenjin SDKs send data over encrypted connections (HTTPS). Advertising data is retained by Google under its policy. Google keeps user-level analytics data for up to 14 months and crash reports for 90 days. Tenjin keeps attribution data for as long as our Tenjin account is active, under its privacy policy, and deletes it when the account is closed (copies may remain in its backups for a limited time).
 
 ## 9. Changes
 
