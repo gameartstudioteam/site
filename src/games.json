@@ -105,5 +105,14 @@
     "short": "A cozy keyboard workshop: type on a 3D keyboard with satisfying sounds, collect keycaps, build custom keyboards and complete orders for clients.",
     "privacy_title": "Privacy Policy for Keycap Workshop: ASMR Clicker",
     "delete_title": "Delete your data - Keycap Workshop: ASMR Clicker"
+  },
+  {
+    "slug": "chickenevolution",
+    "name": "Bugaga Chicken Evolution",
+    "package": "com.GameArtForKids.BugagaChickenEvolution",
+    "icon": "/img/chickenevolution.png",
+    "short": "A brave chicken trains, fights waves of garden bugs through 25 stages and 5 worlds, collects wins and unlocks 13 funny heroes, pets and auras.",
+    "privacy_title": "Privacy Policy for Bugaga Chicken Evolution",
+    "delete_title": "Delete your data - Bugaga Chicken Evolution"
   }
 ]
